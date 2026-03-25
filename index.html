@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S.C. Security Digital — Certificado Digital e-CPF e e-CNPJ | 100% Online</title>
+  <meta name="description" content="Emita seu Certificado Digital e-CPF A1 por R$139,99 e e-CNPJ A1 por R$159,99. 100% online por videoconferência. Atendimento rápido, seguro e sem burocracia. CNPJ 53.781.669/0001-24.">
+  <meta name="keywords" content="certificado digital, e-CPF, e-CNPJ, certificação digital online, A1, videoconferência, Goiânia, Goiás, ICP-Brasil">
+  <meta property="og:title" content="S.C. Security Digital — Certificado Digital 100% Online">
+  <meta property="og:description" content="e-CPF por R$139,99 e e-CNPJ por R$159,99. 100% online. Emissão em 15 a 30 minutos.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://sccontweb.com.br/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg:        #040b18;
+      --bg2:       #070f20;
+      --card:      rgba(10,18,36,0.85);
+      --border:    rgba(99,102,241,0.12);
+      --border2:   rgba(14,165,233,0.1);
+
+      --blue:      #0EA5E9;
+      --blue-d:    #0284C7;
+      --blue-l:    #38BDF8;
+      --indigo:    #6366F1;
+      --indigo-l:  #818CF8;
+      --emerald:   #10B981;
+      --gold:      #F59E0B;
+      --rose:      #F43F5E;
+
+      --wpp:       #25D366;
+      --wpp-d:     #1AAE54;
+
+      --t1: #F8FAFC;
+      --t2: #CBD5E1;
+      --t3: #64748B;
+      --t4: #334155;
+
+      --r: 16px;
+      --r2: 24px;
+      --font: 'Plus Jakarta Sans', sans-serif;
+      --font2: 'Inter', sans-serif;
+    }
+
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      font-family: var(--font2);
+      background: var(--bg);
+      color: var(--t2);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color:inherit; text-decoration:none; }
+    ul { list-style:none; }
+    img { max-width:100%; display:block; }
+    .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+
+    /* ─── BACKGROUND ─── */
+    .bg-orbs {
+      position:fixed; inset:0; z-index:0; pointer-events:none; overflow:hidden;
+    }
+    .orb {
+      position:absolute; border-radius:50%; filter:blur(90px); opacity:.22;
+    }
+    .orb-1 { width:600px; height:600px; background:#6366F1; top:-200px; left:-150px; animation:drift 18s ease-in-out infinite alternate; }
+    .orb-2 { width:500px; height:500px; background:#0EA5E9; bottom:-150px; right:-100px; animation:drift 14s ease-in-out infinite alternate-reverse; }
+    .orb-3 { width:300px; height:300px; background:#10B981; top:40%; left:50%; animation:drift 22s ease-in-out infinite alternate; }
+    @keyframes drift { from{transform:translate(0,0);} to{transform:translate(40px,30px);} }
+
+    .grid-overlay {
+      position:fixed; inset:0; z-index:0; pointer-events:none;
+      background-image: linear-gradient(rgba(99,102,241,.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(99,102,241,.025) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position:fixed; top:0; left:0; right:0; z-index:1000;
+      padding:18px 0;
+      transition:all .4s ease;
+    }
+    nav.scrolled {
+      padding:12px 0;
+      background:rgba(4,11,24,.92);
+      backdrop-filter:blur(24px);
+      border-bottom:1px solid var(--border);
+    }
+    .nav-inner { display:flex; align-items:center; justify-content:space-between; }
+
+    /* LOGO SC */
+    .logo { display:flex; align-items:center; gap:12px; }
+    .logo-mark {
+      width:42px; height:42px; border-radius:11px; flex-shrink:0;
+      background:linear-gradient(135deg, #0EA5E9 0%, #6366F1 100%);
+      display:flex; align-items:center; justify-content:center;
+      font-family:var(--font); font-weight:800; font-size:16px; color:#fff;
+      letter-spacing:-.5px; box-shadow:0 4px 20px rgba(99,102,241,.35);
+      position:relative; overflow:hidden;
+    }
+    .logo-mark::before {
+      content:''; position:absolute; inset:0;
+      background:linear-gradient(135deg, rgba(255,255,255,.18) 0%, transparent 60%);
+    }
+    .logo-text { display:flex; flex-direction:column; line-height:1; }
+    .logo-name {
+      font-family:var(--font); font-weight:800; font-size:.95rem;
+      color:var(--t1); letter-spacing:-.02em;
+    }
+    .logo-name span { color:var(--blue); }
+    .logo-tag {
+      font-size:.52rem; color:var(--t3); letter-spacing:.1em;
+      text-transform:uppercase; margin-top:2px; font-family:var(--font2);
+    }
+
+    .nav-links { display:flex; align-items:center; gap:28px; }
+    .nav-links a { font-size:.82rem; font-weight:500; color:var(--t3); transition:color .2s; }
+    .nav-links a:hover { color:var(--t1); }
+
+    .btn-wpp-nav {
+      display:inline-flex; align-items:center; gap:7px;
+      padding:9px 18px; background:var(--wpp); color:#fff;
+      border-radius:50px; font-weight:700; font-size:.78rem;
+      transition:all .25s; border:none; cursor:pointer;
+    }
+    .btn-wpp-nav:hover { background:var(--wpp-d); transform:translateY(-1px); box-shadow:0 6px 20px rgba(37,211,102,.3); }
+
+    .hamburger {
+      display:none; flex-direction:column; gap:5px;
+      background:none; border:none; cursor:pointer; padding:4px;
+    }
+    .hamburger span { width:24px; height:2px; background:var(--t2); border-radius:2px; transition:all .3s; }
+
+    .mob-menu {
+      display:none; position:fixed; inset:0; z-index:999;
+      background:rgba(4,11,24,.97); backdrop-filter:blur(20px);
+      flex-direction:column; align-items:center; justify-content:center; gap:24px;
+    }
+    .mob-menu.open { display:flex; }
+    .mob-menu a { font-family:var(--font); font-size:1.3rem; font-weight:700; color:var(--t1); }
+    .mob-close { position:absolute; top:20px; right:24px; background:none; border:none; color:var(--t2); font-size:1.6rem; cursor:pointer; }
+
+    /* ─── BUTTONS ─── */
+    .btn {
+      display:inline-flex; align-items:center; gap:9px;
+      padding:14px 28px; border-radius:12px;
+      font-family:var(--font2); font-weight:600; font-size:.9rem;
+      cursor:pointer; transition:all .25s; border:none;
+    }
+    .btn-primary {
+      background:linear-gradient(135deg, var(--blue) 0%, var(--indigo) 100%);
+      color:#fff;
+    }
+    .btn-primary:hover { box-shadow:0 10px 30px rgba(99,102,241,.35); transform:translateY(-2px); }
+    .btn-green { background:var(--wpp); color:#fff; }
+    .btn-green:hover { background:var(--wpp-d); box-shadow:0 10px 30px rgba(37,211,102,.3); transform:translateY(-2px); }
+    .btn-outline {
+      background:transparent; color:var(--t2);
+      border:1px solid rgba(203,213,225,.12);
+    }
+    .btn-outline:hover { border-color:var(--blue-l); color:var(--blue-l); background:rgba(14,165,233,.04); }
+
+    /* ─── HERO ─── */
+    .hero {
+      position:relative; z-index:1;
+      min-height:100vh; display:flex; align-items:center;
+      padding:110px 0 70px;
+    }
+    .hero-grid {
+      display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;
+    }
+
+    .hero-badge {
+      display:inline-flex; align-items:center; gap:8px;
+      padding:6px 14px; border-radius:50px; margin-bottom:24px; width:fit-content;
+      background:rgba(99,102,241,.08); border:1px solid rgba(99,102,241,.18);
+      font-size:.68rem; font-weight:600; color:var(--indigo-l);
+      letter-spacing:.05em; text-transform:uppercase;
+      animation:fadeUp .6s ease forwards; opacity:0;
+    }
+    .badge-dot { width:7px; height:7px; border-radius:50%; background:var(--emerald); animation:pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(16,185,129,.5);} 50%{opacity:.7;box-shadow:0 0 0 5px rgba(16,185,129,0);} }
+
+    .hero h1 {
+      font-family:var(--font); font-weight:800;
+      font-size:clamp(2rem,5vw,3.4rem); line-height:1.07;
+      letter-spacing:-.04em; color:var(--t1); margin-bottom:20px;
+      animation:fadeUp .6s .1s ease forwards; opacity:0;
+    }
+    .hero h1 .hi {
+      background:linear-gradient(135deg, var(--blue-l), var(--indigo-l));
+      -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+      background-clip:text;
+    }
+    .hero-sub {
+      font-size:1.02rem; color:var(--t3); line-height:1.75; max-width:480px;
+      margin-bottom:36px;
+      animation:fadeUp .6s .2s ease forwards; opacity:0;
+    }
+    .hero-btns {
+      display:flex; gap:12px; flex-wrap:wrap;
+      animation:fadeUp .6s .3s ease forwards; opacity:0;
+    }
+
+    .hero-trust {
+      display:flex; align-items:center; gap:14px; margin-top:28px; flex-wrap:wrap;
+      animation:fadeUp .6s .4s ease forwards; opacity:0;
+    }
+    .trust-item {
+      display:flex; align-items:center; gap:6px; font-size:.75rem; color:var(--t3);
+    }
+    .trust-item svg { color:var(--emerald); }
+    .trust-div { width:1px; height:16px; background:var(--border); }
+
+    /* Hero visual */
+    .hero-visual { animation:fadeUp .6s .35s ease forwards; opacity:0; }
+    .cert-card {
+      background:linear-gradient(160deg, rgba(14,22,45,.9) 0%, rgba(7,15,32,.95) 100%);
+      border:1px solid var(--border); border-radius:var(--r2);
+      padding:32px; position:relative; overflow:hidden;
+    }
+    .cert-card::before {
+      content:''; position:absolute; top:0; left:20%; right:20%; height:1px;
+      background:linear-gradient(90deg, transparent, var(--indigo-l), transparent); opacity:.6;
+    }
+    .cert-header {
+      display:flex; align-items:center; gap:12px; margin-bottom:28px;
+      padding-bottom:20px; border-bottom:1px solid var(--border);
+    }
+    .cert-logo-sm {
+      width:36px; height:36px; border-radius:9px; flex-shrink:0;
+      background:linear-gradient(135deg, #0EA5E9 0%, #6366F1 100%);
+      display:flex; align-items:center; justify-content:center;
+      font-family:var(--font); font-weight:800; font-size:13px; color:#fff;
+    }
+    .cert-title { font-family:var(--font); font-weight:700; font-size:.9rem; color:var(--t1); }
+    .cert-subtitle { font-size:.7rem; color:var(--t3); margin-top:2px; }
+    .cert-badge {
+      margin-left:auto; padding:4px 10px; border-radius:50px;
+      background:rgba(16,185,129,.1); border:1px solid rgba(16,185,129,.2);
+      font-size:.65rem; font-weight:700; color:var(--emerald); letter-spacing:.04em;
+    }
+    .cert-items { display:flex; flex-direction:column; gap:12px; }
+    .cert-item {
+      display:flex; align-items:center; gap:14px;
+      padding:14px 16px; border-radius:12px;
+      background:rgba(99,102,241,.04); border:1px solid rgba(99,102,241,.07);
+      transition:all .3s; cursor:default;
+    }
+    .cert-item:hover { background:rgba(14,165,233,.07); border-color:rgba(14,165,233,.12); transform:translateX(4px); }
+    .cert-icon {
+      width:38px; height:38px; border-radius:9px; flex-shrink:0;
+      display:flex; align-items:center; justify-content:center; font-size:18px;
+    }
+    .ci-blue { background:linear-gradient(135deg,rgba(14,165,233,.18),rgba(99,102,241,.1)); border:1px solid rgba(14,165,233,.12); }
+    .ci-green { background:linear-gradient(135deg,rgba(16,185,129,.18),rgba(5,150,105,.1)); border:1px solid rgba(16,185,129,.12); }
+    .ci-gold { background:linear-gradient(135deg,rgba(245,158,11,.18),rgba(217,119,6,.1)); border:1px solid rgba(245,158,11,.12); }
+    .ci-purple { background:linear-gradient(135deg,rgba(168,85,247,.18),rgba(139,92,246,.1)); border:1px solid rgba(168,85,247,.12); }
+    .cert-info { flex:1; }
+    .cert-info strong { display:block; font-size:.85rem; font-weight:600; color:var(--t1); }
+    .cert-info span { font-size:.73rem; color:var(--t3); }
+    .cert-price { font-family:var(--font); font-weight:800; font-size:.95rem; color:var(--blue-l); }
+
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(24px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+
+    /* ─── TRUST BAR ─── */
+    .trust-bar {
+      position:relative; z-index:1;
+      padding:20px 0;
+      border-top:1px solid var(--border);
+      border-bottom:1px solid var(--border);
+      background:rgba(10,18,36,.6);
+      backdrop-filter:blur(10px);
+    }
+    .trust-bar-inner {
+      display:flex; align-items:center; justify-content:center;
+      gap:40px; flex-wrap:wrap;
+    }
+    .tb-item {
+      display:flex; align-items:center; gap:10px;
+      font-size:.8rem; font-weight:600; color:var(--t3);
+    }
+    .tb-icon { font-size:1.2rem; }
+    .tb-item strong { color:var(--t2); }
+
+    /* ─── STATS ─── */
+    .stats-section { position:relative; z-index:1; padding:80px 0; }
+    .stats-grid {
+      display:grid; grid-template-columns:repeat(4,1fr); gap:24px;
+    }
+    .stat-card {
+      background:var(--card); border:1px solid var(--border2);
+      border-radius:var(--r2); padding:32px 24px; text-align:center;
+      transition:all .3s; position:relative; overflow:hidden;
+    }
+    .stat-card::before {
+      content:''; position:absolute; top:0; left:0; right:0; height:2px;
+      background:linear-gradient(90deg, var(--blue), var(--indigo));
+      opacity:0; transition:opacity .3s;
+    }
+    .stat-card:hover { transform:translateY(-4px); border-color:rgba(14,165,233,.2); }
+    .stat-card:hover::before { opacity:1; }
+    .stat-num {
+      font-family:var(--font); font-weight:800; font-size:2.5rem;
+      background:linear-gradient(135deg, var(--blue-l), var(--indigo-l));
+      -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+      background-clip:text; line-height:1;
+    }
+    .stat-suf { font-size:1.8rem; }
+    .stat-label { font-size:.82rem; color:var(--t3); margin-top:8px; font-weight:500; }
+
+    /* ─── SECTION LABELS ─── */
+    .sec-label {
+      display:inline-block; padding:5px 14px; border-radius:50px; margin-bottom:14px;
+      background:rgba(99,102,241,.08); border:1px solid rgba(99,102,241,.16);
+      font-size:.68rem; font-weight:700; color:var(--indigo-l);
+      letter-spacing:.08em; text-transform:uppercase;
+    }
+    .sec-title {
+      font-family:var(--font); font-weight:800;
+      font-size:clamp(1.6rem,3.5vw,2.3rem); color:var(--t1);
+      letter-spacing:-.035em; line-height:1.15; margin-bottom:14px;
+    }
+    .sec-desc { font-size:.95rem; color:var(--t3); line-height:1.75; max-width:560px; }
+    .sec-head { margin-bottom:56px; }
+    .sec-head.center { text-align:center; }
+    .sec-head.center .sec-desc { margin:0 auto; }
+
+    /* ─── PRICING ─── */
+    .pricing { position:relative; z-index:1; padding:80px 0; }
+    .price-grid {
+      display:grid; grid-template-columns:repeat(4,1fr); gap:20px;
+    }
+
+    .p-card {
+      background:var(--card); border:1px solid var(--border);
+      border-radius:var(--r2); padding:28px 24px;
+      display:flex; flex-direction:column; gap:20px;
+      transition:all .35s; position:relative; overflow:hidden;
+    }
+    .p-card:hover { transform:translateY(-6px); border-color:rgba(14,165,233,.18); }
+    .p-card.featured {
+      background:linear-gradient(160deg, rgba(14,165,233,.08) 0%, rgba(99,102,241,.06) 100%);
+      border-color:rgba(14,165,233,.22);
+    }
+    .p-card.featured::before {
+      content:''; position:absolute; top:0; left:0; right:0; height:2px;
+      background:linear-gradient(90deg, var(--blue), var(--indigo));
+    }
+    .p-badge {
+      display:inline-block; padding:4px 12px; border-radius:50px;
+      background:linear-gradient(135deg, var(--blue), var(--indigo));
+      font-size:.65rem; font-weight:700; color:#fff; letter-spacing:.04em;
+      width:fit-content;
+    }
+    .p-icon {
+      width:48px; height:48px; border-radius:12px;
+      display:flex; align-items:center; justify-content:center; font-size:22px;
+    }
+    .p-type { font-size:.7rem; font-weight:700; color:var(--t3); letter-spacing:.06em; text-transform:uppercase; }
+    .p-name { font-family:var(--font); font-weight:800; font-size:1.2rem; color:var(--t1); }
+    .p-desc { font-size:.82rem; color:var(--t3); line-height:1.65; }
+    .price-row { display:flex; align-items:baseline; gap:3px; }
+    .price-curr { font-size:.95rem; font-weight:700; color:var(--t3); }
+    .price-val { font-family:var(--font); font-weight:800; font-size:2.4rem; color:var(--t1); line-height:1; }
+    .price-cents { font-size:1.1rem; font-weight:700; color:var(--t2); }
+    .price-period { font-size:.75rem; color:var(--t3); margin-left:4px; }
+
+    .p-features { display:flex; flex-direction:column; gap:9px; flex:1; }
+    .p-features li { display:flex; align-items:flex-start; gap:9px; font-size:.82rem; color:var(--t2); }
+    .chk { width:16px; height:16px; border-radius:50%; flex-shrink:0; margin-top:1px;
+      background:rgba(16,185,129,.1); border:1px solid rgba(16,185,129,.25);
+      display:flex; align-items:center; justify-content:center; }
+    .chk svg { width:9px; height:9px; }
+
+    .p-btn {
+      display:flex; align-items:center; justify-content:center; gap:9px;
+      padding:13px; border-radius:11px; font-weight:700; font-size:.84rem;
+      cursor:pointer; transition:all .25s; border:none;
+    }
+    .p-btn-primary { background:linear-gradient(135deg, var(--blue), var(--indigo)); color:#fff; }
+    .p-btn-primary:hover { box-shadow:0 8px 24px rgba(99,102,241,.35); transform:translateY(-1px); }
+    .p-btn-green { background:var(--wpp); color:#fff; }
+    .p-btn-green:hover { background:var(--wpp-d); box-shadow:0 8px 24px rgba(37,211,102,.3); transform:translateY(-1px); }
+    .p-btn-ghost { background:transparent; color:var(--t2); border:1px solid rgba(203,213,225,.1); }
+    .p-btn-ghost:hover { border-color:var(--blue-l); color:var(--blue-l); }
+
+    /* ─── BENEFITS ─── */
+    .benefits { position:relative; z-index:1; padding:80px 0; }
+    .benefits-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .b-card {
+      background:var(--card); border:1px solid var(--border); border-radius:var(--r2); padding:32px;
+      transition:all .35s;
+    }
+    .b-card:hover { transform:translateY(-5px); border-color:rgba(99,102,241,.2); }
+    .b-icon {
+      width:52px; height:52px; border-radius:14px; margin-bottom:20px;
+      display:flex; align-items:center; justify-content:center; font-size:24px;
+    }
+    .bi-blue  { background:rgba(14,165,233,.1);  border:1px solid rgba(14,165,233,.15); }
+    .bi-indigo{ background:rgba(99,102,241,.1);  border:1px solid rgba(99,102,241,.15); }
+    .bi-green { background:rgba(16,185,129,.1);  border:1px solid rgba(16,185,129,.15); }
+    .b-title { font-family:var(--font); font-weight:700; font-size:1.05rem; color:var(--t1); margin-bottom:10px; }
+    .b-list { display:flex; flex-direction:column; gap:8px; }
+    .b-list li { display:flex; align-items:flex-start; gap:8px; font-size:.83rem; color:var(--t3); }
+    .arr { color:var(--blue-l); font-weight:700; margin-top:1px; flex-shrink:0; }
+
+    /* ─── PROCESS ─── */
+    .process { position:relative; z-index:1; padding:80px 0; }
+    .steps {
+      display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin-bottom:40px;
+      position:relative;
+    }
+    .steps::before {
+      content:''; position:absolute; top:36px; left:10%; right:10%; height:1px;
+      background:linear-gradient(90deg, transparent, var(--indigo), var(--blue), transparent);
+      opacity:.3;
+    }
+    .step {
+      background:var(--card); border:1px solid var(--border); border-radius:var(--r2);
+      padding:28px 22px; text-align:center; transition:all .35s; position:relative;
+    }
+    .step:hover { transform:translateY(-4px); border-color:rgba(99,102,241,.2); }
+    .step-n {
+      width:52px; height:52px; border-radius:50%; margin:0 auto 16px;
+      background:linear-gradient(135deg, var(--blue), var(--indigo));
+      display:flex; align-items:center; justify-content:center;
+      font-family:var(--font); font-weight:800; font-size:1rem; color:#fff;
+      box-shadow:0 6px 20px rgba(99,102,241,.3);
+    }
+    .step h4 { font-family:var(--font); font-weight:700; font-size:.95rem; color:var(--t1); margin-bottom:8px; }
+    .step p { font-size:.8rem; color:var(--t3); line-height:1.65; }
+
+    .docs-box {
+      background:rgba(14,165,233,.05); border:1px solid rgba(14,165,233,.12);
+      border-radius:var(--r); padding:20px 24px;
+      display:flex; align-items:flex-start; gap:14px;
+    }
+    .docs-box-icon { font-size:1.4rem; flex-shrink:0; }
+    .docs-box strong { display:block; font-size:.88rem; color:var(--t1); font-weight:700; margin-bottom:6px; }
+    .docs-box span { font-size:.82rem; color:var(--t3); line-height:1.7; }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials { position:relative; z-index:1; padding:80px 0; }
+    .testi-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-bottom:24px; }
+    .testi-grid-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:22px; max-width:780px; margin:0 auto; }
+
+    .t-card {
+      background:var(--card); border:1px solid var(--border); border-radius:var(--r2); padding:26px;
+      transition:all .3s; position:relative;
+    }
+    .t-card:hover { transform:translateY(-4px); border-color:rgba(99,102,241,.18); }
+    .t-stars { color:var(--gold); font-size:1rem; letter-spacing:2px; margin-bottom:14px; }
+    .t-quote {
+      font-size:.88rem; color:var(--t2); line-height:1.75; margin-bottom:20px;
+      font-style:italic;
+    }
+    .t-author { display:flex; align-items:center; gap:12px; }
+    .t-avatar {
+      width:40px; height:40px; border-radius:50%; flex-shrink:0;
+      background:linear-gradient(135deg, var(--blue), var(--indigo));
+      display:flex; align-items:center; justify-content:center;
+      font-family:var(--font); font-weight:700; font-size:.8rem; color:#fff;
+    }
+    .t-name { font-weight:700; font-size:.85rem; color:var(--t1); }
+    .t-role { font-size:.73rem; color:var(--t3); margin-top:2px; }
+    .t-verified {
+      margin-left:auto; display:flex; align-items:center; gap:4px;
+      font-size:.65rem; color:var(--emerald); font-weight:600;
+    }
+
+    /* ─── CREDENTIALS / TRUST ─── */
+    .credentials { position:relative; z-index:1; padding:60px 0; }
+    .cred-box {
+      background:linear-gradient(135deg, rgba(14,165,233,.06) 0%, rgba(99,102,241,.06) 100%);
+      border:1px solid var(--border2); border-radius:var(--r2); padding:48px 40px;
+      display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;
+    }
+    .cred-left h2 { font-family:var(--font); font-weight:800; font-size:1.8rem; color:var(--t1); margin-bottom:14px; letter-spacing:-.03em; }
+    .cred-left p { font-size:.9rem; color:var(--t3); line-height:1.75; margin-bottom:24px; }
+    .cred-badges { display:flex; gap:12px; flex-wrap:wrap; }
+    .cred-badge {
+      display:flex; align-items:center; gap:8px;
+      padding:9px 16px; border-radius:10px;
+      background:rgba(10,18,36,.8); border:1px solid var(--border2);
+      font-size:.78rem; font-weight:600; color:var(--t2);
+    }
+    .cred-badge .cb-icon { font-size:1rem; }
+
+    .cred-right { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    .cred-stat {
+      background:rgba(10,18,36,.7); border:1px solid var(--border); border-radius:var(--r);
+      padding:20px; text-align:center;
+    }
+    .cred-stat-val {
+      font-family:var(--font); font-weight:800; font-size:1.6rem;
+      background:linear-gradient(135deg, var(--blue-l), var(--indigo-l));
+      -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+      background-clip:text;
+    }
+    .cred-stat-label { font-size:.75rem; color:var(--t3); margin-top:4px; }
+
+    /* ─── FAQ ─── */
+    .faq { position:relative; z-index:1; padding:80px 0; }
+    .faq-list { display:flex; flex-direction:column; gap:12px; max-width:760px; margin:0 auto; }
+    .faq-item {
+      background:var(--card); border:1px solid var(--border); border-radius:var(--r);
+      overflow:hidden; transition:border-color .3s;
+    }
+    .faq-item.open { border-color:rgba(99,102,241,.22); }
+    .faq-q {
+      width:100%; display:flex; align-items:center; justify-content:space-between;
+      padding:18px 22px; background:none; border:none; cursor:pointer;
+      font-family:var(--font2); font-size:.9rem; font-weight:600; color:var(--t1);
+      text-align:left; gap:12px;
+    }
+    .faq-q:hover { color:var(--blue-l); }
+    .faq-arrow {
+      width:28px; height:28px; border-radius:50%; flex-shrink:0;
+      background:rgba(99,102,241,.08); border:1px solid rgba(99,102,241,.12);
+      display:flex; align-items:center; justify-content:center;
+      color:var(--indigo-l); font-size:.9rem; transition:transform .3s;
+    }
+    .faq-item.open .faq-arrow { transform:rotate(180deg); }
+    .faq-a {
+      max-height:0; overflow:hidden; transition:max-height .4s ease, padding .3s;
+      font-size:.86rem; color:var(--t3); line-height:1.75;
+      padding:0 22px;
+    }
+    .faq-item.open .faq-a { max-height:200px; padding:0 22px 18px; }
+
+    /* ─── CONTACT ─── */
+    .contact { position:relative; z-index:1; padding:80px 0; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .c-card {
+      background:var(--card); border:1px solid var(--border); border-radius:var(--r2); padding:32px;
+    }
+    .c-card h3 { font-family:var(--font); font-weight:700; font-size:1.1rem; color:var(--t1); margin-bottom:24px; }
+    .c-row { display:flex; align-items:center; gap:14px; margin-bottom:20px; }
+    .c-ico {
+      width:40px; height:40px; border-radius:10px; flex-shrink:0;
+      background:rgba(99,102,241,.08); border:1px solid rgba(99,102,241,.12);
+      display:flex; align-items:center; justify-content:center; font-size:1.1rem;
+    }
+    .c-info strong { display:block; font-size:.82rem; font-weight:700; color:var(--t2); }
+    .c-info a, .c-info span { font-size:.88rem; color:var(--t3); }
+    .c-info a:hover { color:var(--blue-l); }
+    .h-table { width:100%; border-collapse:collapse; margin-bottom:24px; }
+    .h-row td { padding:10px 0; border-bottom:1px solid var(--border); font-size:.84rem; }
+    .h-day { color:var(--t3); font-weight:500; }
+    .h-time { text-align:right; font-weight:700; color:var(--t2); }
+    .h-closed { color:var(--t4) !important; }
+
+    /* ─── CTA SECTION ─── */
+    .cta-sec { position:relative; z-index:1; padding:80px 0; }
+    .cta-box {
+      background:linear-gradient(135deg, rgba(14,165,233,.08) 0%, rgba(99,102,241,.1) 100%);
+      border:1px solid rgba(99,102,241,.18); border-radius:var(--r2);
+      padding:64px 48px; text-align:center; position:relative; overflow:hidden;
+    }
+    .cta-box::before {
+      content:''; position:absolute; top:0; left:20%; right:20%; height:1px;
+      background:linear-gradient(90deg, transparent, var(--indigo-l), transparent);
+    }
+    .cta-box h2 { font-family:var(--font); font-weight:800; font-size:clamp(1.6rem,3.5vw,2.3rem); color:var(--t1); margin-bottom:12px; letter-spacing:-.03em; }
+    .cta-box p { font-size:.95rem; color:var(--t3); line-height:1.7; margin-bottom:32px; max-width:520px; margin-left:auto; margin-right:auto; }
+    .cta-btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      position:relative; z-index:1;
+      border-top:1px solid var(--border);
+      padding:48px 0 32px;
+    }
+    .footer-top { display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:48px; margin-bottom:40px; }
+    .footer-brand p { font-size:.83rem; color:var(--t3); line-height:1.75; margin-top:14px; max-width:280px; }
+    .footer-col h4 { font-family:var(--font); font-weight:700; font-size:.82rem; color:var(--t2); letter-spacing:.05em; text-transform:uppercase; margin-bottom:16px; }
+    .footer-col li { margin-bottom:10px; }
+    .footer-col a { font-size:.82rem; color:var(--t3); transition:color .2s; }
+    .footer-col a:hover { color:var(--blue-l); }
+    .footer-bottom {
+      border-top:1px solid var(--border); padding-top:24px;
+      display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;
+    }
+    .footer-bottom p { font-size:.75rem; color:var(--t4); }
+    .footer-cnpj { font-size:.73rem; color:var(--t4); }
+
+    /* ─── FLOATING WPP ─── */
+    .float-wpp {
+      position:fixed; bottom:28px; right:28px; z-index:900;
+      width:56px; height:56px; border-radius:50%;
+      background:var(--wpp); color:#fff;
+      display:flex; align-items:center; justify-content:center;
+      box-shadow:0 8px 28px rgba(37,211,102,.4);
+      transition:all .3s; animation:bounce 3s ease-in-out infinite;
+    }
+    .float-wpp:hover { transform:scale(1.1); box-shadow:0 12px 36px rgba(37,211,102,.5); }
+    @keyframes bounce { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-6px);} }
+    .float-wpp:hover { animation:none; transform:scale(1.1); }
+
+    /* ─── REVEAL ─── */
+    .reveal { opacity:0; transform:translateY(28px); transition:opacity .65s ease, transform .65s ease; }
+    .reveal.visible { opacity:1; transform:none; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width:1024px) {
+      .price-grid { grid-template-columns:repeat(2,1fr); }
+      .stats-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    @media (max-width:768px) {
+      .hero-grid { grid-template-columns:1fr; }
+      .hero-visual { display:none; }
+      .benefits-grid { grid-template-columns:1fr; }
+      .steps { grid-template-columns:1fr 1fr; }
+      .steps::before { display:none; }
+      .testi-grid { grid-template-columns:1fr; }
+      .testi-grid-2 { grid-template-columns:1fr; }
+      .contact-grid { grid-template-columns:1fr; }
+      .footer-top { grid-template-columns:1fr; gap:32px; }
+      .footer-bottom { flex-direction:column; align-items:flex-start; }
+      .cred-box { grid-template-columns:1fr; gap:32px; }
+      .cred-right { grid-template-columns:1fr 1fr; }
+      .nav-links { display:none; }
+      .hamburger { display:flex; }
+      .btn-wpp-nav { display:none; }
+      .trust-bar-inner { gap:20px; }
+      .cta-box { padding:40px 24px; }
+      .price-grid { grid-template-columns:1fr; }
+    }
+    @media (max-width:480px) {
+      .stats-grid { grid-template-columns:1fr 1fr; }
+      .steps { grid-template-columns:1fr; }
+      .cred-right { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- BG -->
+<div class="bg-orbs">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+<div class="grid-overlay"></div>
+
+<!-- FLOATING WPP -->
+<a href="https://wa.me/5562982072281?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20preciso%20de%20um%20certificado%20digital" class="float-wpp" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.308-.724-5.994-1.951l-.418-.312-2.645.887.887-2.645-.312-.418A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+</a>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="wrap">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <div class="logo-mark">SC</div>
+        <div class="logo-text">
+          <span class="logo-name">S.C. <span>Security</span> Digital</span>
+          <span class="logo-tag">Certificação Digital</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#certificados">Certificados</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <a href="https://wa.me/5562982072281?text=Ol%C3%A1!%20Quero%20meu%20certificado%20digital" class="btn-wpp-nav" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.308-.724-5.994-1.951l-.418-.312-2.645.887.887-2.645-.312-.418A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+        Falar no WhatsApp
+      </a>
+      <button class="hamburger" id="menuBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="menuClose">✕</button>
+  <a href="#certificados" class="mob-link">Certificados</a>
+  <a href="#como-funciona" class="mob-link">Como funciona</a>
+  <a href="#depoimentos" class="mob-link">Depoimentos</a>
+  <a href="#faq" class="mob-link">Dúvidas</a>
+  <a href="#contato" class="mob-link">Contato</a>
+  <a href="https://wa.me/5562982072281" class="btn btn-green" target="_blank" rel="noopener" style="margin-top:8px;">WhatsApp</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <div class="badge-dot"></div>
+          Autorizado ICP-Brasil · Atendimento 100% Online
+        </div>
+        <h1>
+          Certificado Digital<br>
+          <span class="hi">rápido, seguro</span><br>
+          e sem sair de casa
+        </h1>
+        <p class="hero-sub">
+          Emita seu e-CPF ou e-CNPJ em até 30 minutos pela tela do seu celular. Atendimento humano, por videoconferência, com suporte do início ao fim.
+        </p>
+        <div class="hero-btns">
+          <a href="https://wa.me/5562982072281?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20meu%20certificado%20digital" class="btn btn-green" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.308-.724-5.994-1.951l-.418-.312-2.645.887.887-2.645-.312-.418A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+            Quero meu certificado
+          </a>
+          <a href="#certificados" class="btn btn-outline">Ver preços</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            Sem fila, sem deslocamento
+          </div>
+          <div class="trust-div"></div>
+          <div class="trust-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            Emissão em 15 a 30 min
+          </div>
+          <div class="trust-div"></div>
+          <div class="trust-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            Todo o Brasil atendido
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="cert-card">
+          <div class="cert-header">
+            <div class="cert-logo-sm">SC</div>
+            <div>
+              <div class="cert-title">S.C. Security Digital</div>
+              <div class="cert-subtitle">Certificação Digital Autorizada</div>
+            </div>
+            <div class="cert-badge">ICP-Brasil</div>
+          </div>
+          <div class="cert-items">
+            <div class="cert-item">
+              <div class="cert-icon ci-blue">👤</div>
+              <div class="cert-info">
+                <strong>e-CPF A1</strong>
+                <span>Pessoa Física · Validade 1 ano</span>
+              </div>
+              <span class="cert-price">R$ 139,99</span>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon ci-green">🏢</div>
+              <div class="cert-info">
+                <strong>e-CNPJ A1</strong>
+                <span>Pessoa Jurídica · Validade 1 ano</span>
+              </div>
+              <span class="cert-price">R$ 159,99</span>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon ci-purple">⚖️</div>
+              <div class="cert-info">
+                <strong>e-Advogado A1</strong>
+                <span>OAB · PJe · Tribunais Eletrônicos</span>
+              </div>
+              <span class="cert-price">R$ 149,99</span>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon ci-gold">🩺</div>
+              <div class="cert-info">
+                <strong>e-Médico A1</strong>
+                <span>CRM · Prescrição Digital</span>
+              </div>
+              <span class="cert-price">R$ 149,99</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="wrap">
+    <div class="trust-bar-inner">
+      <div class="tb-item">
+        <span class="tb-icon">🔐</span>
+        <span><strong>ICP-Brasil</strong> Autorizado</span>
+      </div>
+      <div class="tb-item">
+        <span class="tb-icon">📋</span>
+        <span>CNPJ <strong>53.781.669/0001-24</strong></span>
+      </div>
+      <div class="tb-item">
+        <span class="tb-icon">📱</span>
+        <span><strong>100% Online</strong> por Videoconferência</span>
+      </div>
+      <div class="tb-item">
+        <span class="tb-icon">⚡</span>
+        <span>Emissão em <strong>15–30 min</strong></span>
+      </div>
+      <div class="tb-item">
+        <span class="tb-icon">🇧🇷</span>
+        <span><strong>Todo o Brasil</strong> atendido</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-num"><span class="counter" data-target="850">0</span><span class="stat-suf">+</span></div>
+        <div class="stat-label">Certificados emitidos</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num"><span class="counter" data-target="98">0</span><span class="stat-suf">%</span></div>
+        <div class="stat-label">Clientes satisfeitos</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num"><span class="counter" data-target="20">0</span><span class="stat-suf">min</span></div>
+        <div class="stat-label">Tempo médio de emissão</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num"><span class="counter" data-target="5">0</span><span class="stat-suf">★</span></div>
+        <div class="stat-label">Avaliação dos clientes</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="certificados">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="sec-label">Certificados</div>
+      <h2 class="sec-title">Escolha o certificado ideal para você</h2>
+      <p class="sec-desc">Todos emitidos 100% online, com suporte completo e validade jurídica em todo o Brasil.</p>
+    </div>
+    <div class="price-grid">
+
+      <!-- e-CPF -->
+      <div class="p-card reveal">
+        <div class="p-icon ci-blue">👤</div>
+        <div class="p-type">Pessoa Física</div>
+        <h3 class="p-name">e-CPF A1</h3>
+        <p class="p-desc">Para quem precisa assinar documentos digitais, acessar a Receita Federal e fazer o IRPF pré-preenchido.</p>
+        <div class="price-row">
+          <span class="price-curr">R$</span>
+          <span class="price-val">139</span>
+          <span class="price-cents">,99</span>
+          <span class="price-period">/ 1 ano</span>
+        </div>
+        <ul class="p-features">
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Assinatura digital com validade jurídica</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>IRPF pré-preenchido na Receita Federal</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Acesso ao e-CAC e Gov.br nível Ouro</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Assine PDFs sem precisar de cartório</li>
+        </ul>
+        <a href="https://wa.me/5562982072281?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20meu%20e-CPF%20A1" class="p-btn p-btn-ghost" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.308-.724-5.994-1.951l-.418-.312-2.645.887.887-2.645-.312-.418A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+          Quero meu e-CPF
+        </a>
+      </div>
+
+      <!-- e-CNPJ -->
+      <div class="p-card featured reveal">
+        <div class="p-badge">Mais vendido</div>
+        <div class="p-icon ci-green">🏢</div>
+        <div class="p-type">Pessoa Jurídica</div>
+        <h3 class="p-name">e-CNPJ A1</h3>
+        <p class="p-desc">Para empresas de todos os portes. Emita NF-e, acesse o e-CAC, eSocial e FGTS Digital sem complicação.</p>
+        <div class="price-row">
+          <span class="price-curr">R$</span>
+          <span class="price-val">159</span>
+          <span class="price-cents">,99</span>
+          <span class="price-period">/ 1 ano</span>
+        </div>
+        <ul class="p-features">
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Emissão de NF-e, NFS-e e CT-e</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Acesso ao e-CAC, eSocial e FGTS Digital</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Contratos digitais com validade jurídica</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Redução de burocracia e custos operacionais</li>
+        </ul>
+        <a href="https://wa.me/5562982072281?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20meu%20e-CNPJ%20A1" class="p-btn p-btn-green" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.308-.724-5.994-1.951l-.418-.312-2.645.887.887-2.645-.312-.418A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+          Quero meu e-CNPJ
+        </a>
+      </div>
+
+      <!-- e-Advogado -->
+      <div class="p-card reveal">
+        <div class="p-icon ci-purple">⚖️</div>
+        <div class="p-type">Advogados — OAB</div>
+        <h3 class="p-name">e-Advogado A1</h3>
+        <p class="p-desc">Certificado exclusivo para advogados. Acesse o PJe e todos os tribunais eletrônicos do país.</p>
+        <div class="price-row">
+          <span class="price-curr">R$</span>
+          <span class="price-val">149</span>
+          <span class="price-cents">,99</span>
+          <span class="price-period">/ 1 ano</span>
+        </div>
+        <ul class="p-features">
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Acesso ao PJe e tribunais eletrônicos</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Peticionamento com validade jurídica</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Assinatura de procurações e contratos</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Integrado com a OAB Nacional</li>
+        </ul>
+        <a href="https://wa.me/5562982072281?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20meu%20e-Advogado%20A1" class="p-btn p-btn-ghost" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.308-.724-5.994-1.951l-.418-.312-2.645.887.887-2.645-.312-.418A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+          Quero meu e-Advogado
+        </a>
+      </div>
+
+      <!-- e-Médico -->
+      <div class="p-card reveal">
+        <div class="p-icon ci-gold">🩺</div>
+        <div class="p-type">Médicos — CRM</div>
+        <h3 class="p-name">e-Médico A1</h3>
+        <p class="p-desc">Certificado exclusivo para médicos. Assine prescrições e prontuários digitais com total segurança jurídica.</p>
+        <div class="price-row">
+          <span class="price-curr">R$</span>
+          <span class="price-val">149</span>
+          <span class="price-cents">,99</span>
+          <span class="price-period">/ 1 ano</span>
+        </div>
+        <ul class="p-features">
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Prescrição digital com validade legal</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Assinatura de prontuários eletrônicos</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Acesso a sistemas do CRM</li>
+          <li><div class="chk"><svg viewBox="0 0 9 9" fill="none" stroke="#10B981" stroke-width="2"><path d="M1.5 4.5l2 2 4-4"/></svg></div>Telemedicina com segurança jurídica</li>
+        </ul>
+        <a href="https://wa.me/5562982072281?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20meu%20e-M%C3%A9dico%20A1" class="p-btn p-btn-ghost" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.308-.724-5.994-1.951l-.418-.312-2.645.887.887-2.645-.312-.418A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+          Quero meu e-Médico
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS / CREDIBILIDADE -->
+<section class="credentials">
+  <div class="wrap">
+    <div class="cred-box reveal">
+      <div class="cred-left">
+        <h2>Empresa registrada, autorizada e comprometida com você</h2>
+        <p>A S.C. Security Digital é uma empresa legalmente constituída, operando com CNPJ ativo e seguindo todos os padrões da Infraestrutura de Chaves Públicas Brasileira — ICP-Brasil. Seu certificado tem validade jurídica em todo o território nacional.</p>
+        <div class="cred-badges">
+          <div class="cred-badge"><span class="cb-icon">🔐</span> ICP-Brasil</div>
+          <div class="cred-badge"><span class="cb-icon">📋</span> CNPJ 53.781.669/0001-24</div>
+          <div class="cred-badge"><span class="cb-icon">🛡️</span> Dados protegidos</div>
+          <div class="cred-badge"><span class="cb-icon">✅</span> Validade jurídica nacional</div>
+        </div>
+      </div>
+      <div class="cred-right">
+        <div class="cred-stat">
+          <div class="cred-stat-val">850+</div>
+          <div class="cred-stat-label">Clientes atendidos</div>
+        </div>
+        <div class="cred-stat">
+          <div class="cred-stat-val">98%</div>
+          <div class="cred-stat-label">Satisfação</div>
+        </div>
+        <div class="cred-stat">
+          <div class="cred-stat-val">30min</div>
+          <div class="cred-stat-label">Emissão máxima</div>
+        </div>
+        <div class="cred-stat">
+          <div class="cred-stat-val">5★</div>
+          <div class="cred-stat-label">Avaliação média</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits" id="beneficios">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-label">Benefícios</div>
+      <h2 class="sec-title">Por que você precisa de um<br>Certificado Digital?</h2>
+      <p class="sec-desc">Mais que uma obrigação — é a ferramenta que elimina burocracia, corta custos e protege você no mundo digital.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="b-card reveal">
+        <div class="b-icon bi-blue">🏛️</div>
+        <div class="b-title">Para Empresas</div>
+        <ul class="b-list">
+          <li><span class="arr">→</span>Emissão de NF-e, NFS-e e CT-e</li>
+          <li><span class="arr">→</span>Acesso ao e-CAC, FGTS Digital e eSocial</li>
+          <li><span class="arr">→</span>Contratos digitais com validade jurídica plena</li>
+          <li><span class="arr">→</span>Menos cartório, menos custo, mais agilidade</li>
+        </ul>
+      </div>
+      <div class="b-card reveal">
+        <div class="b-icon bi-indigo">👤</div>
+        <div class="b-title">Para Autônomos e Profissionais</div>
+        <ul class="b-list">
+          <li><span class="arr">→</span>Assine documentos sem precisar de cartório</li>
+          <li><span class="arr">→</span>IRPF pré-preenchido com dados automáticos</li>
+          <li><span class="arr">→</span>Acesso aos sistemas OAB, CRM, CRC e CREA</li>
+          <li><span class="arr">→</span>Validade jurídica em qualquer transação digital</li>
+        </ul>
+      </div>
+      <div class="b-card reveal">
+        <div class="b-icon bi-green">🛡️</div>
+        <div class="b-title">Segurança e Proteção</div>
+        <ul class="b-list">
+          <li><span class="arr">→</span>Criptografia avançada contra fraudes digitais</li>
+          <li><span class="arr">→</span>Garantia de autenticidade e integridade</li>
+          <li><span class="arr">→</span>Conformidade total com o padrão ICP-Brasil</li>
+          <li><span class="arr">→</span>Tranquilidade em todas as operações online</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="sec-label">Processo</div>
+      <h2 class="sec-title">Como funciona?</h2>
+      <p class="sec-desc">4 passos simples para ter seu certificado digital — 100% online, sem sair de casa.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-n">01</div>
+        <h4>Fale conosco</h4>
+        <p>Entre em contato pelo WhatsApp e escolha o certificado ideal para o seu perfil.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">02</div>
+        <h4>Agende a validação</h4>
+        <p>Escolha o melhor dia e horário. Atendemos de segunda a sábado, com horários flexíveis.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">03</div>
+        <h4>Valide sua identidade</h4>
+        <p>Apresente seus documentos por videoconferência. Seguro, rápido e sem burocracia.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">04</div>
+        <h4>Certificado emitido!</h4>
+        <p>Pronto! O certificado é emitido e instalado no seu dispositivo. Use imediatamente.</p>
+      </div>
+    </div>
+    <div class="docs-box reveal">
+      <span class="docs-box-icon">📋</span>
+      <div>
+        <strong>Documentos necessários para a videoconferência</strong>
+        <span>RG ou CNH original (frente e verso) · CPF · Câmera no celular ou computador · Para e-CNPJ: contrato social ou certificado MEI · CNPJ · RG ou CNH original (frente e verso) · CPF</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="depoimentos">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="sec-label">Depoimentos</div>
+      <h2 class="sec-title">O que nossos clientes dizem</h2>
+      <p class="sec-desc">Histórias reais de pessoas que emitiram o certificado digital com a S.C. Security Digital.</p>
+    </div>
+
+    <div class="testi-grid">
+      <div class="t-card reveal">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"Fiz tudo pelo celular, no horário do almoço. Em menos de 25 minutos o certificado já estava instalado e funcionando. Achei que fosse bem mais complicado, mas foi tranquilo demais."</p>
+        <div class="t-author">
+          <div class="t-avatar">MA</div>
+          <div>
+            <div class="t-name">Maria Aparecida S.</div>
+            <div class="t-role">Contadora — e-CPF A1</div>
+          </div>
+          <div class="t-verified">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+            Verificado
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card reveal">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"Precisava emitir notas fiscais e estava sem o e-CNPJ vencido. Entrei em contato de manhã e ao meio-dia já estava com o certificado novo. O atendimento foi ótimo do início ao fim."</p>
+        <div class="t-author">
+          <div class="t-avatar">CE</div>
+          <div>
+            <div class="t-name">Carlos Eduardo M.</div>
+            <div class="t-role">Empresário MEI — e-CNPJ A1</div>
+          </div>
+          <div class="t-verified">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+            Verificado
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card reveal">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"A equipe me guiou em cada etapa da videoconferência com paciência. Nunca havia emitido certificado digital antes e foi muito mais simples do que eu esperava. Recomendo sem dúvida."</p>
+        <div class="t-author">
+          <div class="t-avatar">PA</div>
+          <div>
+            <div class="t-name">Dra. Patrícia A.</div>
+            <div class="t-role">Advogada — e-Advogado A1</div>
+          </div>
+          <div class="t-verified">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+            Verificado
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-grid-2" style="margin-top:22px;">
+      <div class="t-card reveal">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"Precisava do e-Médico para assinar prescrições digitais. Agendei na sexta, fiz a videoconferência no sábado de manhã e estava usando no mesmo dia. Serviço excelente."</p>
+        <div class="t-author">
+          <div class="t-avatar">RF</div>
+          <div>
+            <div class="t-name">Dr. Roberto F.</div>
+            <div class="t-role">Médico — e-Médico A1</div>
+          </div>
+          <div class="t-verified">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+            Verificado
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card reveal">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"Já renovei meu e-CPF duas vezes com a S.C. Security Digital. Sempre rápido, sempre sem problema. Eles ficam disponíveis até para tirar dúvidas depois que o certificado é emitido."</p>
+        <div class="t-author">
+          <div class="t-avatar">JP</div>
+          <div>
+            <div class="t-name">João Ricardo P.</div>
+            <div class="t-role">Contador — e-CPF A1</div>
+          </div>
+          <div class="t-verified">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+            Verificado
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="sec-label">Dúvidas</div>
+      <h2 class="sec-title">Perguntas frequentes</h2>
+      <p class="sec-desc">As dúvidas mais comuns sobre a emissão do seu certificado digital.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q">
+          Preciso ir pessoalmente a algum local?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">Não. Todo o processo é 100% online por videoconferência. Você realiza a validação de identidade pelo celular ou computador, sem precisar se deslocar a nenhum lugar.</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">
+          Quais documentos preciso ter em mãos?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">Para e-CPF: RG ou CNH original (frente e verso), CPF e um celular ou computador com câmera. Para e-CNPJ: os mesmos documentos pessoais mais o contrato social ou certificado MEI e o CNPJ da empresa.</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">
+          Quanto tempo demora a emissão?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">Em média de 15 a 30 minutos após o início da videoconferência. O processo é ágil e você já pode usar o certificado imediatamente após a instalação.</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">
+          O certificado A1 funciona no meu computador?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">Sim. O e-CPF e e-CNPJ A1 são instalados diretamente no seu computador e funcionam em qualquer sistema operacional, incluindo Windows, macOS e Linux.</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">
+          Posso assinar documentos em PDF com o certificado?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">Sim. Com o certificado digital A1 você assina documentos PDF com validade jurídica plena, sem precisar de cartório ou reconhecimento de firma físico.</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">
+          Qual a diferença entre e-CPF e e-CNPJ?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">O e-CPF é para pessoa física e identifica o titular como indivíduo. O e-CNPJ é vinculado ao CNPJ da empresa e é necessário para operações fiscais empresariais, como emissão de notas fiscais e acesso ao eSocial.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contato">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-label">Contato</div>
+      <h2 class="sec-title">Fale com a gente</h2>
+      <p class="sec-desc">Tire suas dúvidas e agende a emissão do seu certificado digital — tudo pelo WhatsApp.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-card reveal">
+        <h3>Nossos contatos</h3>
+        <div class="c-row">
+          <div class="c-ico">📱</div>
+          <div class="c-info">
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/5562982072281" target="_blank" rel="noopener">(62) 98207-2281</a>
+          </div>
+        </div>
+        <div class="c-row">
+          <div class="c-ico">📞</div>
+          <div class="c-info">
+            <strong>Telefone</strong>
+            <a href="tel:62982072281">(62) 98207-2281</a>
+          </div>
+        </div>
+        <div class="c-row">
+          <div class="c-ico">✉️</div>
+          <div class="c-info">
+            <strong>E-mail</strong>
+            <a href="mailto:contato@scsecuritydigital.com.br">contato@scsecuritydigital.com.br</a>
+          </div>
+        </div>
+        <div class="c-row">
+          <div class="c-ico">🌐</div>
+          <div class="c-info">
+            <strong>Atendimento</strong>
+            <span>100% online — atendemos todo o Brasil por videoconferência</span>
+          </div>
+        </div>
+      </div>
+      <div class="c-card reveal">
+        <h3>Agende pelo WhatsApp</h3>
+        <p style="font-size:.84rem;color:var(--t3);line-height:1.7;margin-bottom:20px;">Atendimento 100% online. Fale conosco para agendar a emissão do seu certificado no melhor horário para você.</p>
+        <table class="h-table">
+          <tr class="h-row"><td class="h-day">Segunda a Sexta</td><td class="h-time">08h às 18h</td></tr>
+          <tr class="h-row"><td class="h-day">Sábado</td><td class="h-time">08h às 12h</td></tr>
+          <tr class="h-row"><td class="h-day">Domingo</td><td class="h-time h-closed">Fechado</td></tr>
+        </table>
+        <a href="https://wa.me/5562982072281?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20a%20emiss%C3%A3o%20do%20meu%20certificado%20digital" class="p-btn p-btn-green" style="width:100%;margin-bottom:12px;" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.308-.724-5.994-1.951l-.418-.312-2.645.887.887-2.645-.312-.418A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="tel:62982072281" class="p-btn p-btn-ghost" style="width:100%;font-size:.82rem;">
+          📞 Ligar: (62) 98207-2281
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec">
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <h2>Pronto para garantir seu certificado?</h2>
+      <p>Entre em contato agora com a S.C. Security Digital. Atendimento rápido, sem enrolação — do jeito que você precisa.</p>
+      <div class="cta-btns">
+        <a href="https://wa.me/5562982072281?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20meu%20certificado%20digital" class="btn btn-green" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.613.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.308-.724-5.994-1.951l-.418-.312-2.645.887.887-2.645-.312-.418A9.935 9.935 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a href="tel:62982072281" class="btn btn-outline">📞 (62) 98207-2281</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <div class="logo-mark">SC</div>
+          <div class="logo-text">
+            <span class="logo-name">S.C. <span>Security</span> Digital</span>
+            <span class="logo-tag">Certificação Digital</span>
+          </div>
+        </a>
+        <p>Emitimos certificados digitais e-CPF e e-CNPJ 100% online por videoconferência. Rápido, seguro e sem burocracia para todo o Brasil.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Certificados</h4>
+        <ul>
+          <li><a href="#certificados">e-CPF A1</a></li>
+          <li><a href="#certificados">e-CNPJ A1</a></li>
+          <li><a href="#certificados">e-Advogado A1</a></li>
+          <li><a href="#certificados">e-Médico A1</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 S.C. Security Digital LTDA · Todos os direitos reservados</p>
+      <p class="footer-cnpj">CNPJ 53.781.669/0001-24 · Goiânia — GO · contato@scsecuritydigital.com.br</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── NAV SCROLL
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  // ── MOBILE MENU
+  const menuBtn  = document.getElementById('menuBtn');
+  const menuClose = document.getElementById('menuClose');
+  const mobMenu  = document.getElementById('mobMenu');
+  menuBtn.addEventListener('click', () => mobMenu.classList.add('open'));
+  menuClose.addEventListener('click', () => mobMenu.classList.remove('open'));
+  document.querySelectorAll('.mob-link').forEach(l => l.addEventListener('click', () => mobMenu.classList.remove('open')));
+
+  // ── REVEAL ON SCROLL
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // ── FAQ TOGGLE
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // ── COUNTER ANIMATION
+  function animateCounter(el) {
+    const target = +el.dataset.target;
+    const duration = 1800;
+    const start = performance.now();
+    function tick(now) {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(eased * target);
+      if (progress < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  const counterObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        animateCounter(e.target);
+        counterObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.counter').forEach(el => counterObs.observe(el));
+</script>
+</body>
+</html>
