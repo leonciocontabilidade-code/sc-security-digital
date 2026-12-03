@@ -181,11 +181,12 @@
     .cert-top { display:flex; justify-content:space-between; align-items:center; gap:12px; }
     .cert-top b { font-family:var(--font-h); font-size:16px; }
     .cert-pill { font-size:12px; font-weight:700; padding:6px 12px; border-radius:999px; background:#EEF0F6; color:#3A4262; }
-    .cert-label { margin-top:44px; font-family:var(--font-h); font-size:14px; color:#6B7280; letter-spacing:.08em; }
-    .cert-name { font-family:var(--font-h); font-weight:700; font-size:28px; margin-top:6px; }
-    .cert-foot { display:flex; justify-content:space-between; align-items:flex-end; margin-top:48px; padding-top:24px; border-top:1px solid #E5E7EF; }
-    .cert-foot small { display:block; font-size:12px; color:#6B7280; }
-    .cert-foot b { font-size:16px; }
+    .cert-list { margin-top:28px; display:grid; gap:14px; }
+    .cert-row { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px 20px; border:1px solid #E5E7EF; border-radius:16px; background:#F8F9FC; }
+    .cert-info strong { display:block; font-family:var(--font-h); font-weight:700; font-size:20px; }
+    .cert-info span { display:block; font-size:13px; color:#5A6175; margin-top:2px; }
+    .cert-price { font-family:var(--font-h); font-weight:800; font-size:22px; white-space:nowrap; }
+    .cert-foot { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-top:28px; padding-top:20px; border-top:1px solid #E5E7EF; font-size:14px; color:#5A6175; }
     .cert-seal { width:56px; height:56px; border-radius:16px; background:var(--accent); display:flex; align-items:center; justify-content:center; }
     .cert-seal .ck { width:28px; height:28px; stroke:var(--ink); }
     .cert-chip { position:absolute; right:0; bottom:0; background:var(--white); color:var(--ink); border-radius:16px; padding:16px 20px; box-shadow:0 18px 40px rgba(0,0,0,.3); font-size:14px; }
@@ -469,14 +470,22 @@
           </div>
         </div>
 
-        <div class="hero-visual" aria-hidden="true">
+        <div class="hero-visual">
           <div class="cert-card">
-            <div class="cert-top"><b>S.C. Security Digital</b><span class="cert-pill">e-CPF A1</span></div>
-            <div class="cert-label">TITULAR</div>
-            <div class="cert-name">Seu nome aqui</div>
+            <div class="cert-top"><b>S.C. Security Digital</b><span class="cert-pill">ICP-Brasil</span></div>
+            <div class="cert-list">
+              <div class="cert-row">
+                <div class="cert-info"><strong>e-CPF A1</strong><span>Pessoa física · Validade 1 ano</span></div>
+                <div class="cert-price">R$ 149,99</div>
+              </div>
+              <div class="cert-row">
+                <div class="cert-info"><strong>e-CNPJ A1</strong><span>Pessoa jurídica · Validade 1 ano</span></div>
+                <div class="cert-price">R$ 169,99</div>
+              </div>
+            </div>
             <div class="cert-foot">
-              <div><small>Validade</small><b>1 ano</b></div>
-              <div class="cert-seal"><svg class="ck" style="stroke:#0B0F1E"><use href="#ic-ck"/></svg></div>
+              <span>Emissão 100% online por videoconferência</span>
+              <div class="cert-seal"><svg class="ck" style="stroke:#0B0F1E" aria-hidden="true"><use href="#ic-ck"/></svg></div>
             </div>
           </div>
           <div class="cert-chip"><b>Emissão em 15 a 30 min</b><span>Videoconferência guiada</span></div>
